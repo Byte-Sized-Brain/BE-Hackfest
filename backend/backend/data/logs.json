@@ -2933,5 +2933,32 @@
     "threat_score": 0.6,
     "timestamp": "2026-02-22T15:04:45.171627",
     "log_id": 6
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222161207",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T16:12:07.479976",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222161759",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T16:17:59.189232",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware",
+    "attack_id": "TEST-20260222170229",
+    "intensity": 0.15,
+    "threat_score": 0.2,
+    "timestamp": "2026-02-22T17:02:31.430939",
+    "log_id": 3
   }
 ]

@@ -30,7 +30,7 @@ export default function SettingsPage() {
               <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-primary to-accent flex items-center justify-center">
                 <Settings className="w-6 h-6 text-primary-foreground" />
               </div>
-              <h1 className="text-4xl md:text-5xl font-bold text-balance">
+              <h1 className="text-4xl md:text-5xl font-bold text-balance text-white">
                 System Configuration
               </h1>
             </div>

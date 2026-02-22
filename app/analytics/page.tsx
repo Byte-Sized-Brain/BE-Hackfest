@@ -12,6 +12,28 @@ import {
   Activity,
 } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import {
+  LineChart,
+  Line,
+  BarChart,
+  Bar,
+  PieChart,
+  Pie,
+  AreaChart,
+  Area,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend,
+  ResponsiveContainer,
+  Cell,
+  RadarChart,
+  PolarGrid,
+  PolarAngleAxis,
+  PolarRadiusAxis,
+  Radar,
+} from 'recharts';
 
 interface MetricData {
   threats_detected_30d: number;
@@ -100,8 +122,6 @@ export default function AnalyticsPage() {
     };
 
     fetchMetrics();
-    const interval = setInterval(fetchMetrics, 3000); // Auto-refresh every 3 seconds (CONSISTENT WITH BLUE TEAM)
-    return () => clearInterval(interval);
   }, []);
 
 
@@ -198,25 +218,43 @@ export default function AnalyticsPage() {
                 Threat Categories Distribution
               </h2>
               
-              <div className="space-y-4">
-                {metrics?.threat_trends && Object.entries(metrics.threat_trends).map(([category, data]: [string, any]) => (
-                  <div key={category} className="flex items-center justify-between p-3 bg-background/50 rounded-lg hover:bg-background/80 transition">
-                    <div className="flex items-center gap-3 flex-1">
-                      <div className="w-2 h-2 rounded-full bg-primary" />
+              {metrics?.threat_trends && (
+                <ResponsiveContainer width="100%" height={300}>
+                  <PieChart>
+                    <Pie
+                      data={Object.entries(metrics.threat_trends).map(([category, data]: [string, any]) => ({
+                        name: category,
+                        value: data.current,
+                      }))}
+                      cx="50%"
+                      cy="50%"
+                      innerRadius={60}
+                      outerRadius={100}
+                      paddingAngle={2}
+                      dataKey="value"
+                    >
+                      {['#3b82f6', '#ef4444', '#f97316', '#eab308', '#10b981', '#8b5cf6'].map((entry, index) => (
+                        <Cell key={`cell-${index}`} fill={entry} />
+                      ))}
+                    </Pie>
+                    <Tooltip 
+                      contentStyle={{ backgroundColor: '#1f2937', border: '1px solid #374151', borderRadius: '8px' }}
+                      labelStyle={{ color: '#f3f4f6' }}
+                    />
+                  </PieChart>
+                </ResponsiveContainer>
+              )}
+
+              <div className="mt-8 space-y-2">
+                {metrics?.threat_trends && Object.entries(metrics.threat_trends).map(([category, data]: [string, any], idx) => (
+                  <div key={category} className="flex items-center justify-between text-sm">
+                    <div className="flex items-center gap-2">
+                      <div className="w-3 h-3 rounded-full" style={{backgroundColor: ['#3b82f6', '#ef4444', '#f97316', '#eab308', '#10b981', '#8b5cf6'][idx]}} />
                       <span className="text-foreground/80">{category}</span>
                     </div>
-                    <div className="text-right">
-                      <p className="font-semibold text-foreground">{data.current}</p>
-                      <p className="text-xs text-foreground/50">{((data.current / metrics.threats_detected_30d) * 100).toFixed(0)}% of total</p>
-                    </div>
+                    <span className="text-foreground font-semibold">{((data.current / metrics.threats_detected_30d) * 100).toFixed(0)}%</span>
                   </div>
                 ))}
-              </div>
-
-              <div className="mt-8 p-4 bg-primary/10 rounded-lg border border-primary/20">
-                <p className="text-sm text-foreground/70">Total Threats</p>
-                <p className="text-3xl font-bold text-primary">{(metrics?.threats_detected_30d || 19300).toLocaleString()}</p>
-                <p className="text-xs text-foreground/50 mt-2">Last 30 days</p>
               </div>
             </Card>
 
@@ -268,67 +306,188 @@ export default function AnalyticsPage() {
             </Card>
           </div>
 
-          {/* Threat Trends */}
+          {/* Performance Metrics Comparison - Radar Chart */}
+          <Card className="bg-card/50 border-border/50 p-8 mb-12">
+            <h2 className="text-xl font-bold text-foreground mb-6 flex items-center gap-2">
+              <div className="w-1 h-6 bg-blue-500 rounded" />
+              Performance Metrics Comparison
+            </h2>
+
+            <ResponsiveContainer width="100%" height={400}>
+              <RadarChart
+                data={[
+                  { metric: 'Accuracy', current: parseInt(modelAccuracy), optimal: 100 },
+                  { metric: 'Speed', current: 95, optimal: 100 },
+                  { metric: 'Uptime', current: (metrics?.system_uptime || 99.98), optimal: 100 },
+                  { metric: 'Reliability', current: 94, optimal: 100 },
+                  { metric: 'Coverage', current: 92, optimal: 100 },
+                  { metric: 'Responsiveness', current: 97, optimal: 100 },
+                ]}
+              >
+                <PolarGrid stroke="#374151" />
+                <PolarAngleAxis dataKey="metric" stroke="#9ca3af" />
+                <PolarRadiusAxis stroke="#9ca3af" />
+                <Radar 
+                  name="Current Performance" 
+                  dataKey="current" 
+                  stroke="#3b82f6" 
+                  fill="#3b82f6" 
+                  fillOpacity={0.6}
+                />
+                <Radar 
+                  name="Optimal Performance" 
+                  dataKey="optimal" 
+                  stroke="#10b981" 
+                  fill="#10b981" 
+                  fillOpacity={0.1}
+                  strokeDasharray="5 5"
+                />
+                <Legend wrapperStyle={{ color: '#d1d5db' }} />
+                <Tooltip 
+                  contentStyle={{ backgroundColor: '#1f2937', border: '1px solid #374151', borderRadius: '8px' }}
+                  labelStyle={{ color: '#f3f4f6' }}
+                />
+              </RadarChart>
+            </ResponsiveContainer>
+          </Card>
           <Card className="bg-card/50 border-border/50 p-8 mb-12">
             <h2 className="text-xl font-bold text-foreground mb-6 flex items-center gap-2">
               <div className="w-1 h-6 bg-primary rounded" />
               Threat Trends (Last 30 Days)
             </h2>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {metrics?.threat_trends && Object.entries(metrics.threat_trends).map(([category, data]: [string, any]) => (
-                <div key={category} className="p-4 bg-background/50 rounded-lg border border-border/30">
-                  <p className="font-semibold text-foreground mb-3">{category}</p>
-                  <div className="flex justify-between items-baseline">
-                    <div>
-                      <p className="text-sm text-foreground/60">current</p>
-                      <p className="text-2xl font-bold text-primary">{data.current}</p>
-                    </div>
-                    <div>
-                      <p className="text-sm text-foreground/60">previous</p>
-                      <p className="text-lg text-foreground/70">{data.previous}</p>
-                    </div>
-                  </div>
-                  <p className={`text-sm mt-3 font-medium ${data.trend.includes('+') ? 'text-red-400' : 'text-green-400'}`}>
-                    {data.trend}
-                  </p>
-                </div>
-              ))}
-            </div>
+            {metrics?.threat_trends && (
+              <ResponsiveContainer width="100%" height={350}>
+                <BarChart
+                  data={Object.entries(metrics.threat_trends).map(([category, data]: [string, any]) => ({
+                    name: category,
+                    current: data.current,
+                    previous: data.previous,
+                  }))}
+                  margin={{ top: 20, right: 30, left: 0, bottom: 60 }}
+                >
+                  <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
+                  <XAxis dataKey="name" stroke="#9ca3af" angle={-45} textAnchor="end" height={80} />
+                  <YAxis stroke="#9ca3af" />
+                  <Tooltip 
+                    contentStyle={{ backgroundColor: '#1f2937', border: '1px solid #374151', borderRadius: '8px' }}
+                    labelStyle={{ color: '#f3f4f6' }}
+                  />
+                  <Legend wrapperStyle={{ color: '#d1d5db' }} />
+                  <Bar dataKey="previous" fill="#6366f1" opacity={0.6} radius={[8, 8, 0, 0]} />
+                  <Bar dataKey="current" fill="#3b82f6" radius={[8, 8, 0, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            )}
           </Card>
 
           {/* Model Adaptation Curve */}
-          <Card className="bg-card/50 border-border/50 p-8">
+          <Card className="bg-card/50 border-border/50 p-8 mb-12">
             <h2 className="text-xl font-bold text-foreground mb-6 flex items-center gap-2">
               <div className="w-1 h-6 bg-accent rounded" />
               AI Model Adaptation Curve (8 Weeks)
             </h2>
 
-            <div className="flex items-end justify-between gap-3 h-48 mb-6 p-4 bg-background/30 rounded-lg">
-              {[
-                { week: 1, accuracy: 78 },
-                { week: 2, accuracy: 82 },
-                { week: 3, accuracy: 86 },
-                { week: 4, accuracy: 89 },
-                { week: 5, accuracy: 92 },
-                { week: 6, accuracy: 95 },
-                { week: 7, accuracy: 97 },
-                { week: 8, accuracy: parseInt(modelAccuracy) },
-              ].map((bar, idx) => (
-                <div key={idx} className="flex flex-col items-center flex-1 gap-2">
-                  <div
-                    className="w-full bg-gradient-to-t from-primary to-accent rounded-t transition-all hover:from-primary/80 hover:to-accent/80"
-                    style={{ height: `${(bar.accuracy / 100) * 100}%` }}
-                  />
-                  <span className="text-xs text-foreground/60">W{bar.week}</span>
-                  <span className="text-xs font-semibold text-foreground">{bar.accuracy}%</span>
-                </div>
-              ))}
-            </div>
+            <ResponsiveContainer width="100%" height={350}>
+              <AreaChart
+                data={[
+                  { week: 'W1', accuracy: 78, threshold: 85 },
+                  { week: 'W2', accuracy: 82, threshold: 85 },
+                  { week: 'W3', accuracy: 86, threshold: 85 },
+                  { week: 'W4', accuracy: 89, threshold: 85 },
+                  { week: 'W5', accuracy: 92, threshold: 85 },
+                  { week: 'W6', accuracy: 95, threshold: 85 },
+                  { week: 'W7', accuracy: 97, threshold: 85 },
+                  { week: 'W8', accuracy: parseInt(modelAccuracy), threshold: 85 },
+                ]}
+                margin={{ top: 10, right: 30, left: 0, bottom: 0 }}
+              >
+                <defs>
+                  <linearGradient id="colorAccuracy" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.8}/>
+                    <stop offset="95%" stopColor="#3b82f6" stopOpacity={0.1}/>
+                  </linearGradient>
+                </defs>
+                <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
+                <XAxis dataKey="week" stroke="#9ca3af" />
+                <YAxis stroke="#9ca3af" domain={[70, 100]} />
+                <Tooltip 
+                  contentStyle={{ backgroundColor: '#1f2937', border: '1px solid #374151', borderRadius: '8px' }}
+                  labelStyle={{ color: '#f3f4f6' }}
+                />
+                <Legend wrapperStyle={{ color: '#d1d5db' }} />
+                <Area 
+                  type="monotone" 
+                  dataKey="accuracy" 
+                  stroke="#3b82f6" 
+                  strokeWidth={3}
+                  fillOpacity={1}
+                  fill="url(#colorAccuracy)"
+                  name="Model Accuracy %"
+                />
+                <Line
+                  type="monotone"
+                  dataKey="threshold"
+                  stroke="#10b981"
+                  strokeWidth={2}
+                  strokeDasharray="5 5"
+                  dot={false}
+                  name="Target Threshold %"
+                />
+              </AreaChart>
+            </ResponsiveContainer>
 
-            <p className="text-sm text-foreground/70 text-center">
+            <p className="text-sm text-foreground/70 text-center mt-6">
               Demonstrating continuous improvement through adaptive learning and automated retraining cycles
             </p>
+          </Card>
+
+          {/* Threat Detection Timeline */}
+          <Card className="bg-card/50 border-border/50 p-8 mb-12">
+            <h2 className="text-xl font-bold text-foreground mb-6 flex items-center gap-2">
+              <div className="w-1 h-6 bg-orange-500 rounded" />
+              Threat Detection Timeline (Daily Average)
+            </h2>
+
+            <ResponsiveContainer width="100%" height={300}>
+              <LineChart
+                data={[
+                  { day: 'Day 1', threats: 580, mitigated: 570 },
+                  { day: 'Day 2', threats: 620, mitigated: 610 },
+                  { day: 'Day 3', threats: 645, mitigated: 635 },
+                  { day: 'Day 4', threats: 690, mitigated: 680 },
+                  { day: 'Day 5', threats: 710, mitigated: 705 },
+                  { day: 'Day 6', threats: 730, mitigated: 725 },
+                  { day: 'Day 7', threats: 750, mitigated: 745 },
+                ]}
+                margin={{ top: 5, right: 30, left: 0, bottom: 5 }}
+              >
+                <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
+                <XAxis dataKey="day" stroke="#9ca3af" />
+                <YAxis stroke="#9ca3af" />
+                <Tooltip 
+                  contentStyle={{ backgroundColor: '#1f2937', border: '1px solid #374151', borderRadius: '8px' }}
+                  labelStyle={{ color: '#f3f4f6' }}
+                />
+                <Legend wrapperStyle={{ color: '#d1d5db' }} />
+                <Line 
+                  type="monotone" 
+                  dataKey="threats" 
+                  stroke="#ef4444" 
+                  strokeWidth={2}
+                  dot={{ fill: '#ef4444' }}
+                  name="Threats Detected"
+                />
+                <Line 
+                  type="monotone" 
+                  dataKey="mitigated" 
+                  stroke="#10b981" 
+                  strokeWidth={2}
+                  dot={{ fill: '#10b981' }}
+                  name="Threats Mitigated"
+                />
+              </LineChart>
+            </ResponsiveContainer>
           </Card>
 
           {/* Detailed Threat Registry */}

@@ -61,7 +61,7 @@ export default function GovernancePage() {
               <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-primary to-accent flex items-center justify-center">
                 <Shield className="w-6 h-6 text-primary-foreground" />
               </div>
-              <h1 className="text-4xl md:text-5xl font-bold text-balance">
+              <h1 className="text-4xl md:text-5xl font-bold text-balance text-white">
                 Explainable AI & Audit
               </h1>
             </div>
@@ -102,7 +102,7 @@ export default function GovernancePage() {
 
           {/* Explained Detections */}
           <div className="mb-12">
-            <h2 className="text-2xl font-bold mb-6 flex items-center gap-3">
+            <h2 className="text-2xl font-bold mb-6 flex items-center gap-3 text-white">
               <BarChart3 className="w-6 h-6 text-primary" />
               Recent Detections Explained
             </h2>
