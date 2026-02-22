@@ -2960,5 +2960,122 @@
     "threat_score": 0.2,
     "timestamp": "2026-02-22T17:02:31.430939",
     "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222182914",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T18:29:14.170246",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware",
+    "attack_id": "TEST-20260222183245",
+    "intensity": 0.15,
+    "threat_score": 0.2,
+    "timestamp": "2026-02-22T18:32:45.424311",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222184943",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T18:49:43.588231",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222185243",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T18:52:43.837266+05:30",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222191747",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:17:47.187521+05:30",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware",
+    "attack_id": "TEST-20260222191754",
+    "intensity": 0.6,
+    "threat_score": 0.2,
+    "timestamp": "2026-02-22T19:17:54.373128+05:30",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222191800",
+    "intensity": 0.6,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:18:00.499436+05:30",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222191815",
+    "intensity": 0.4,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:18:15.579279+05:30",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware",
+    "attack_id": "TEST-20260222191821",
+    "intensity": 0.4,
+    "threat_score": 0.2,
+    "timestamp": "2026-02-22T19:18:21.945446+05:30",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222191832",
+    "intensity": 0.4,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:18:32.387785+05:30",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222191839",
+    "intensity": 0.4,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:18:39.335802+05:30",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222191932",
+    "intensity": 0.6,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:19:32.165986+05:30",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222192133",
+    "intensity": 0.7,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T19:21:33.141412+05:30",
+    "log_id": 10
   }
 ]

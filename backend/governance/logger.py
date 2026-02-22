@@ -6,9 +6,12 @@ Critical for regulatory compliance and accountability.
 
 import json
 import os
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import sqlite3
+
+# Indian Standard Time (UTC+5:30)
+IST = timezone(timedelta(hours=5, minutes=30))
 
 
 class AuditLogger:
@@ -96,7 +99,7 @@ class AuditLogger:
         
         # Ensure timestamp
         if 'timestamp' not in event_data:
-            event_data['timestamp'] = datetime.now().isoformat()
+            event_data['timestamp'] = datetime.now(tz=IST).isoformat()
         
         # Add log ID
         self.log_counter += 1
@@ -192,9 +195,7 @@ class AuditLogger:
         """
         Get activity timeline for last N hours.
         """
-        from datetime import timedelta
-        
-        cutoff = datetime.now() - timedelta(hours=hours)
+        cutoff = datetime.now(tz=IST) - timedelta(hours=hours)
         cutoff_iso = cutoff.isoformat()
         
         timeline = [log for log in self.logs if log.get('timestamp', '') > cutoff_iso]
@@ -213,7 +214,7 @@ class AuditLogger:
         """
         
         report = {
-            'report_timestamp': datetime.now().isoformat(),
+            'report_timestamp': datetime.now(tz=IST).isoformat(),
             'total_logs': len(self.logs),
             'detection_summary': {},
             'override_summary': {},
@@ -289,7 +290,7 @@ class AuditLogger:
         """
         from datetime import timedelta
         
-        cutoff = datetime.now() - timedelta(days=days)
+        cutoff = datetime.now(tz=IST) - timedelta(days=days)
         cutoff_iso = cutoff.isoformat()
         
         recent_logs = [log for log in self.logs if log.get('timestamp', '') > cutoff_iso]
@@ -297,7 +298,7 @@ class AuditLogger:
         
         # Archive old logs
         if old_logs:
-            archive_path = self.log_path.replace('.json', f'_archive_{datetime.now().strftime("%Y%m%d")}.json')
+            archive_path = self.log_path.replace('.json', f'_archive_{datetime.now(tz=IST).strftime("%Y%m%d")}.json')
             try:
                 with open(archive_path, 'w') as f:
                     json.dump(old_logs, f, indent=2, default=str)
