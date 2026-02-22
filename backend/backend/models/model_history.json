@@ -1,0 +1,42 @@
+[
+  {
+    "version": "v1.0.1",
+    "accuracy": 1.0,
+    "training_samples": 600,
+    "last_retrained": "2026-02-22T12:59:24.582679",
+    "improvement": 0.15000000000000002,
+    "model_type": "RandomForest",
+    "n_estimators": 150,
+    "max_depth": 15
+  },
+  {
+    "version": "v1.0.2",
+    "accuracy": 1.0,
+    "training_samples": 600,
+    "last_retrained": "2026-02-22T12:59:29.666186",
+    "improvement": 0.0,
+    "model_type": "RandomForest",
+    "n_estimators": 150,
+    "max_depth": 15
+  },
+  {
+    "version": "v1.0.3",
+    "accuracy": 1.0,
+    "training_samples": 600,
+    "last_retrained": "2026-02-22T13:48:41.235414",
+    "improvement": 0.0,
+    "model_type": "RandomForest",
+    "n_estimators": 150,
+    "max_depth": 15
+  },
+  {
+    "version": "v1.0.4",
+    "accuracy": 1.0,
+    "training_samples": 600,
+    "last_retrained": "2026-02-22T13:49:22.943075",
+    "improvement": 0.0,
+    "model_type": "RandomForest",
+    "n_estimators": 150,
+    "max_depth": 15
+  }
+]

@@ -1,0 +1,2937 @@
+[
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-CE55E404",
+    "intensity": 0.15,
+    "timestamp": "2026-02-21T18:46:59.644084",
+    "log_id": 1
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-086BC84C",
+    "intensity": 0.15,
+    "timestamp": "2026-02-21T19:00:13.957374",
+    "log_id": 2
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "malware_mutation",
+    "attack_id": "ATK-98F9F4A7",
+    "intensity": 0.15,
+    "timestamp": "2026-02-21T19:00:27.571719",
+    "log_id": 3
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-D05992A2",
+    "intensity": 0.15,
+    "timestamp": "2026-02-21T19:07:27.326415",
+    "log_id": 4
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-8D1D65F0",
+    "intensity": 0.15,
+    "timestamp": "2026-02-21T19:10:22.917159",
+    "log_id": 5
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-1190B22D",
+    "intensity": 0.15,
+    "mutated_payload": [
+      0.023384917898306865,
+      0.9771812833197804,
+      0.6406473866329954,
+      0.5469407614337648,
+      0.33587197248725775,
+      0.5644654607216061
+    ],
+    "timestamp": "2026-02-21T19:18:40.621000",
+    "log_id": 1
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-11BB8293",
+    "intensity": 0.15,
+    "mutated_payload": [
+      0.10147429410781457,
+      0.9400744636260376,
+      0.6141771687393597,
+      0.5492234246957735,
+      0.17909247718550297,
+      0.5961030903047633
+    ],
+    "timestamp": "2026-02-21T19:18:50.606796",
+    "log_id": 2
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "phishing",
+    "attack_id": "ATK-26279014",
+    "intensity": 0.15,
+    "mutated_payload": [
+      0.0,
+      0.4842254538753216,
+      0.640802004096996,
+      0.49239345044259425,
+      0.6960510581671037,
+      0.664601717357878
+    ],
+    "readable_payload": "From: support@amazone-security.com\nSubject: URGENT: Your account has been compromised!\nVerify your identity: [click here]\nPassword reset required immediately.",
+    "timestamp": "2026-02-21T19:21:54.022924",
+    "log_id": 1
+  },
+  {
+    "event_type": "attack_simulation",
+    "attack_type": "malware_mutation",
+    "attack_id": "ATK-15C14DD6",
+    "intensity": 0.15,
+    "mutated_payload": [
+      0.0,
+      0.0,
+      0.36912195993918967,
+      0.24167323772453758,
+      0.9852362161515442,
+      0.09379862135033792,
+      0.012872098669241196,
+      0.6698451633234932,
+      0.6576963309532613,
+      0.7519682893744977
+    ],
+    "readable_payload": "EXE Binary | Entropy: 7.2/8.0 | Packed: UPX2.96 | Strings: Obfuscated | Imports: kernel32(7), advapi32(5) | Behavior: Registry persistence, C2 callback to 185.220.X.X:4444",
+    "timestamp": "2026-02-21T19:23:05.940056",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware_signature",
+    "attack_id": "TEST-20260222060756",
+    "intensity": 0.5,
+    "threat_score": 0.2,
+    "timestamp": "2026-02-22T06:07:56.238249",
+    "log_id": 1
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "'ThreatDetector' object has no attribute 'predict'",
+    "timestamp": "2026-02-22T06:08:05.070736",
+    "log_id": 2
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "'DecisionTreeClassifier' object has no attribute 'monotonic_cst'",
+    "timestamp": "2026-02-22T06:12:40.871525",
+    "log_id": 1
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "'DecisionTreeClassifier' object has no attribute 'monotonic_cst'",
+    "timestamp": "2026-02-22T06:13:13.541141",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T06:15:00.810096",
+    "log_id": 1
+  },
+  {
+    "event_type": "alert_enrichment",
+    "original_score": 0.6,
+    "final_score": 0.6,
+    "confidence": 0.54,
+    "timestamp": "2026-02-22T06:15:37.688659",
+    "log_id": 2
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/full-cycle",
+    "error": "name 'attack_sim' is not defined",
+    "timestamp": "2026-02-22T06:17:49.364793",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "privilege_escalation",
+    "attack_id": "TEST-20260222061842",
+    "intensity": 0.7,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T06:18:42.885825",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T06:18:44.983346",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T06:18:45.064398",
+    "log_id": 3
+  },
+  {
+    "event_type": "alert_enrichment",
+    "original_score": 0.6,
+    "final_score": 0.6,
+    "confidence": 0.54,
+    "timestamp": "2026-02-22T06:18:49.128962",
+    "log_id": 4
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/full-cycle",
+    "error": "too many values to unpack (expected 2)",
+    "timestamp": "2026-02-22T06:18:51.154892",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "privilege_escalation",
+    "attack_id": "TEST-20260222062114",
+    "intensity": 0.7,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T06:21:14.807099",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T06:21:16.899249",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T06:21:16.963434",
+    "log_id": 8
+  },
+  {
+    "event_type": "alert_enrichment",
+    "original_score": 0.6,
+    "final_score": 0.6,
+    "confidence": 0.54,
+    "timestamp": "2026-02-22T06:21:21.040246",
+    "log_id": 9
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/full-cycle",
+    "error": "too many values to unpack (expected 2)",
+    "timestamp": "2026-02-22T06:21:23.058592",
+    "log_id": 10
+  },
+  {
+    "event_type": "full_cycle",
+    "attack_id": "ATK-34323496",
+    "attack_type": "malware_mutation",
+    "threat_detected": false,
+    "confidence": 0.47,
+    "risk_level": "Medium",
+    "timestamp": "2026-02-22T06:22:14.786009",
+    "log_id": 1
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/full-cycle",
+    "error": "Object of type bool is not JSON serializable",
+    "timestamp": "2026-02-22T06:22:14.792726",
+    "log_id": 2
+  },
+  {
+    "event_type": "full_cycle",
+    "attack_id": "ATK-466B6B4C",
+    "attack_type": "malware_mutation",
+    "threat_detected": true,
+    "confidence": 0.64,
+    "risk_level": "High",
+    "timestamp": "2026-02-22T06:22:46.479188",
+    "log_id": 1
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/full-cycle",
+    "error": "Object of type bool is not JSON serializable",
+    "timestamp": "2026-02-22T06:22:46.479188",
+    "log_id": 2
+  },
+  {
+    "event_type": "full_cycle",
+    "attack_id": "ATK-4B1CEE7E",
+    "attack_type": "malware_mutation",
+    "threat_detected": false,
+    "confidence": 0.4,
+    "risk_level": "Medium",
+    "timestamp": "2026-02-22T06:23:14.199846",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T12:12:02.777698",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T12:12:02.863231",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T12:12:02.942774",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222121942",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T12:19:42.825866",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T12:21:35.075622",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.85,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T12:21:35.187332",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T12:21:35.333071",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T12:21:35.453074",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T12:21:35.604424",
+    "log_id": 6
+  },
+  {
+    "event_type": "model_retraining",
+    "new_accuracy": 1.0,
+    "old_accuracy": 0.85,
+    "model_version": "v1.0.1",
+    "timestamp": "2026-02-22T12:59:24.619460",
+    "log_id": 7
+  },
+  {
+    "event_type": "model_retraining",
+    "new_accuracy": 1.0,
+    "old_accuracy": 1.0,
+    "model_version": "v1.0.2",
+    "timestamp": "2026-02-22T12:59:29.685561",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_comprehensive_scan",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:01:10.752697",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_comprehensive_scan",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:01:10.852572",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_comprehensive_scan",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:01:10.953049",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_comprehensive_scan",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:01:11.034367",
+    "log_id": 12
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: threat_logs.id\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:13.164845', 'Unknown', 'Critical', 0.85, 'windows_comprehensive_scan', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4688 | Process created: C:\\\\Windows\\\\System32\\\\powershell.exe | Parent: explorer.exe | Command: powershell -NoProfile -ExecutionPolicy Bypass -Command IEX(New-Object Net.WebClient).DownloadString', 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:13.164845",
+    "log_id": 13
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:15.360420', 5156, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:15.206267\", \"source\": \"System\", \"event_id\": 5156, \"message\": \"EventID: 5156 | Network connection allowed to 203.0.113 ... (79 characters truncated) ... \"threat_type\": \"network_connection\", \"threat_score\": 0.2, \"log_hash\": \"9f6b0665e6d21d5d613fadcc2c7615bc\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.2, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:15.360420",
+    "log_id": 14
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:17.467849', 1, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:17.396152\", \"source\": \"System\", \"event_id\": 1, \"message\": \"EventID: 1 | Image: C:\\\\\\\\Users\\\\\\\\Public\\\\\\\\Downloads\\\\\\\\ ... (64 characters truncated) ... malware)\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"d9d2ff517f16f84e4fbb9b703759261b\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:17.467849",
+    "log_id": 15
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:19.583452', 7035, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:19.520498\", \"source\": \"System\", \"event_id\": 7035, \"message\": \"EventID: 7035 | The Windows Update service entered the  ... (18 characters truncated) ... pectedly\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"082a3c31b8d2ec90c9b7275c4e81b476\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:19.583452",
+    "log_id": 16
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: threat_logs.id\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:21.680539', 'Unknown', 'Critical', 0.85, 'windows_comprehensive_scan', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4688 | Process created: C:\\\\Windows\\\\System32\\\\lsass.exe | Parent: mimikatz.exe | Suspicious parent process', 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:21.685249",
+    "log_id": 17
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:23.799184', 5156, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:23.721474\", \"source\": \"System\", \"event_id\": 5156, \"message\": \"EventID: 5156 | Network connection to 192.168.1.10 port ... (56 characters truncated) ... \"threat_type\": \"network_connection\", \"threat_score\": 0.2, \"log_hash\": \"4ca58b3271ff2a0917b390363dd09656\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.2, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:23.799184",
+    "log_id": 18
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:25.977393', 13, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:25.865414\", \"source\": \"System\", \"event_id\": 13, \"message\": \"EventID: 13 | Registry value modified: HKLM\\\\\\\\System\\\\\\\\ ... (51 characters truncated) ... rameters\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"4cb8ebedf79a8b39e68cf6200963bbb4\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:25.977393",
+    "log_id": 19
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: threat_logs.id\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:48.271142', 'Unknown', 'High', 0.6, 'windows_comprehensive_scan', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4625 | Account Name: user1 | Source Address: 192.168.1.50 | Failure Reason: Invalid password - attempt 1', 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:48.273860",
+    "log_id": 20
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: threat_logs.id\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:50.501773', 'Unknown', 'Critical', 0.85, 'windows_comprehensive_scan', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4688 | Process created: C:\\\\Windows\\\\System32\\\\powershell.exe | Parent: explorer.exe | Command: powershell -NoProfile -ExecutionPolicy Bypass -Command IEX(New-Object Net.WebClient).DownloadString', 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:50.504809",
+    "log_id": 21
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:53.058236', 5156, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:52.592581\", \"source\": \"System\", \"event_id\": 5156, \"message\": \"EventID: 5156 | Network connection allowed to 203.0.113 ... (79 characters truncated) ... \"threat_type\": \"network_connection\", \"threat_score\": 0.2, \"log_hash\": \"9f6b0665e6d21d5d613fadcc2c7615bc\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.2, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:53.060246",
+    "log_id": 22
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:55.648537', 1, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:55.417872\", \"source\": \"System\", \"event_id\": 1, \"message\": \"EventID: 1 | Image: C:\\\\\\\\Users\\\\\\\\Public\\\\\\\\Downloads\\\\\\\\ ... (64 characters truncated) ... malware)\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"d9d2ff517f16f84e4fbb9b703759261b\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:55.652737",
+    "log_id": 23
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:31:58.828412', 7035, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:01:57.743236\", \"source\": \"System\", \"event_id\": 7035, \"message\": \"EventID: 7035 | The Windows Update service entered the  ... (18 characters truncated) ... pectedly\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"082a3c31b8d2ec90c9b7275c4e81b476\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:01:58.829173",
+    "log_id": 24
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: threat_logs.id\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:32:01.099300', 'Unknown', 'Critical', 0.85, 'windows_comprehensive_scan', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4688 | Process created: C:\\\\Windows\\\\System32\\\\lsass.exe | Parent: mimikatz.exe | Suspicious parent process', 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:02:01.100819",
+    "log_id": 25
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:32:04.019548', 5156, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:02:03.200617\", \"source\": \"System\", \"event_id\": 5156, \"message\": \"EventID: 5156 | Network connection to 192.168.1.10 port ... (56 characters truncated) ... \"threat_type\": \"network_connection\", \"threat_score\": 0.2, \"log_hash\": \"4ca58b3271ff2a0917b390363dd09656\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.2, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:02:04.020586",
+    "log_id": 26
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:32:06.246750', 13, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:02:06.107065\", \"source\": \"System\", \"event_id\": 13, \"message\": \"EventID: 13 | Registry value modified: HKLM\\\\\\\\System\\\\\\\\ ... (51 characters truncated) ... rameters\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"4cb8ebedf79a8b39e68cf6200963bbb4\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:02:06.248518",
+    "log_id": 27
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:32:08.457466', 5156, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:02:08.307775\", \"source\": \"System\", \"event_id\": 5156, \"message\": \"EventID: 5156 | DNS query for command-and-control domai ... (40 characters truncated) ... \"threat_type\": \"network_connection\", \"threat_score\": 0.2, \"log_hash\": \"bd9a1df47d06f603e7e898f036dcb8a2\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.2, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:02:08.457466",
+    "log_id": 28
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.IntegrityError) UNIQUE constraint failed: log_events.id\n[SQL: INSERT INTO log_events (id, timestamp, event_id, account, source, action, details, threat_score, parsed_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_windows_comprehensive_scan_0', '2026-02-22 07:32:10.674746', 13, 'unknown', 'System', 'unknown', '{\"timestamp\": \"2026-02-22T13:02:10.510529\", \"source\": \"System\", \"event_id\": 13, \"message\": \"EventID: 13 | Registry value modified: HKLM\\\\\\\\System\\\\\\\\ ... (72 characters truncated) ... eChecker\", \"threat_type\": \"unknown\", \"threat_score\": 0.0, \"log_hash\": \"7b63b39a92cc0b6ed7620a636e6f5df5\", \"severity\": \"Low\", \"detected_patterns\": []}', 0.0, 'windows_comprehensive_scan')]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)",
+    "timestamp": "2026-02-22T13:02:10.674746",
+    "log_id": 29
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:16:21.378525",
+    "log_id": 30
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:16:21.469823",
+    "log_id": 31
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:16:21.611341",
+    "log_id": 32
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:16:23.784325",
+    "log_id": 33
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:23.921287",
+    "log_id": 34
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:26.051125",
+    "log_id": 35
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:16:26.136189",
+    "log_id": 36
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:28.250354",
+    "log_id": 37
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:28.346352",
+    "log_id": 38
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:16:30.543035",
+    "log_id": 39
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:16:30.837165",
+    "log_id": 40
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:33.043897",
+    "log_id": 41
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:33.180021",
+    "log_id": 42
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:35.376820",
+    "log_id": 43
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:16:35.535477",
+    "log_id": 44
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:17:37.657715",
+    "log_id": 45
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:17:37.746676",
+    "log_id": 46
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:17:37.872922",
+    "log_id": 47
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:17:39.997406",
+    "log_id": 48
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:40.068902",
+    "log_id": 49
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:42.189085",
+    "log_id": 50
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:17:42.285359",
+    "log_id": 51
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:44.452073",
+    "log_id": 52
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:44.539249",
+    "log_id": 53
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:17:46.752039",
+    "log_id": 54
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:17:46.886402",
+    "log_id": 55
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:49.061308",
+    "log_id": 56
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:49.236679",
+    "log_id": 57
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:51.486982",
+    "log_id": 58
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:17:51.726916",
+    "log_id": 59
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:21:59.063631",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:22:02.060403",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:22:02.190852",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:22:04.363132",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:04.478807",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:06.645652",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:22:06.792051",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:08.949775",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:09.059725",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:22:11.218456",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:22:11.339830",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:13.539648",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:13.637860",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:15.806644",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:22:15.911103",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:25:03.755068",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:25:03.865721",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:25:04.003106",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:25:06.157886",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:06.292711",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:08.467953",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:25:08.620119",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:10.789302",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:10.924295",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:25:13.142990",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:25:13.340663",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:15.491314",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:15.656142",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:17.885360",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:25:18.024710",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:31:02.770660",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:31:02.972995",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:31:03.171743",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:31:05.404953",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:05.620720",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:07.871843",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:31:08.036606",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:10.266445",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:10.530538",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:31:12.823712",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:31:13.057003",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:15.372185",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:15.849009",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:18.144337",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:31:18.344341",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:33:56.046492",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:33:56.206634",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:33:56.349826",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:33:58.525587",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:33:58.648491",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:00.834591",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:34:00.976747",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:03.155280",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:03.312583",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:34:05.478064",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:34:05.576021",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:07.710133",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:07.825071",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:10.021806",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:34:10.147446",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:42:50.347100",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:42:50.505349",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:42:50.644189",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:42:52.814902",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:42:52.974112",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:42:55.154234",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:42:55.305825",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:42:57.517889",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:42:57.655537",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:42:59.846683",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:43:00.016041",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:43:02.182622",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:43:02.340473",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:43:04.516295",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:43:04.653334",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:47:48.464265",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.85,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:47:48.609438",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:47:48.808770",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:47:48.936529",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "windows_event_log",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:47:49.199119",
+    "log_id": 5
+  },
+  {
+    "event_type": "model_retraining",
+    "new_accuracy": 1.0,
+    "old_accuracy": 1.0,
+    "model_version": "v1.0.3",
+    "timestamp": "2026-02-22T13:48:41.291720",
+    "log_id": 6
+  },
+  {
+    "event_type": "model_retraining",
+    "new_accuracy": 1.0,
+    "old_accuracy": 1.0,
+    "model_version": "v1.0.4",
+    "timestamp": "2026-02-22T13:49:22.944440",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:52:02.849609",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:52:03.076121",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:52:03.267228",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:52:05.556915",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:05.766366",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:08.038764",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:52:08.242679",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:10.465647",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:10.654859",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:52:12.903598",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:52:13.247116",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:15.464873",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:15.634530",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:17.867494",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:52:18.272988",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:53:24.989989",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:53:25.305139",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:53:25.473708",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T13:53:27.684857",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:27.936359",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:30.164850",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:53:30.346175",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:32.562216",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:32.721911",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:53:34.943296",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T13:53:35.147751",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:37.376529",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:37.561922",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:39.772488",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T13:53:39.989056",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222140535",
+    "intensity": 0.98,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:05:35.227704",
+    "log_id": 16
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222141322",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:13:22.623673",
+    "log_id": 17
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "privilege_escalation",
+    "attack_id": "TEST-20260222143149",
+    "intensity": 85,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:31:49.027873",
+    "log_id": 18
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "privilege_escalation",
+    "attack_id": "TEST-20260222143214",
+    "intensity": 85,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:32:14.727419",
+    "log_id": 19
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222143256",
+    "intensity": 0.94,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:32:56.877040",
+    "log_id": 20
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222143339",
+    "intensity": 0.94,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:33:39.592811",
+    "log_id": 21
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222143517",
+    "intensity": 0.85,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:35:17.966813",
+    "log_id": 22
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222143533",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:35:33.650373",
+    "log_id": 23
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.OperationalError) table threat_logs has no column named payload\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, payload, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_brute_force_attack_0', '2026-02-22 09:10:14.323275', 'Brute Force Attack', 'High', 0.8999999999999999, 'brute_force_attack', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4625 | Account Name: user1 | Source Address: 192.168.1.50 | Failure Reason: Invalid password', None, 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+    "timestamp": "2026-02-22T14:40:14.324276",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T14:40:16.468836",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:16.675158",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:18.859668",
+    "log_id": 4
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.OperationalError) table threat_logs has no column named payload\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, payload, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_data_exfiltration_1', '2026-02-22 09:10:18.991185', 'Data Exfiltration', 'Critical', 1.0, 'data_exfiltration', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 5156 | Network connection to external IP 198.51.100.50 port 8888', None, 0, 0.0, None, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+    "timestamp": "2026-02-22T14:40:18.992199",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:21.160832",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:21.322912",
+    "log_id": 7
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/ingest-logs",
+    "error": "(sqlite3.OperationalError) table threat_logs has no column named payload\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, payload, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('log_credential_harvesting_0', '2026-02-22 09:10:23.559313', 'Credential Harvesting', 'High', 0.8999999999999999, 'credential_harvesting', \"['failed_login', 'privilege_escalation', 'process_creation', 'unusual_port', 'dns_anomaly', 'lateral\", 'EventID: 4688 | Process created: C:\\\\Temp\\\\lsass.exe | Suspicious parent process', None, 1, 0.0, 585.106632719695, '{\"patterns\": [\"failed_login\", \"privilege_escalation\", \"process_creation\", \"unusual_port\", \"dns_anomaly\", \"lateral_movement\", \"file_access\"]}', 'v2.4.1')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+    "timestamp": "2026-02-22T14:40:23.560312",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:25.736957",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:25.866912",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:28.032666",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:40:28.161222",
+    "log_id": 12
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "classify_threat_type() missing 3 required positional arguments: 'patterns', 'event_type', and 'message'",
+    "timestamp": "2026-02-22T14:40:46.886337",
+    "log_id": 13
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "classify_threat_type() missing 3 required positional arguments: 'patterns', 'event_type', and 'message'",
+    "timestamp": "2026-02-22T14:40:55.493839",
+    "log_id": 14
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "classify_threat_type() missing 3 required positional arguments: 'patterns', 'event_type', and 'message'",
+    "timestamp": "2026-02-22T14:41:08.425321",
+    "log_id": 15
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "classify_threat_type() missing 3 required positional arguments: 'patterns', 'event_type', and 'message'",
+    "timestamp": "2026-02-22T14:41:55.431177",
+    "log_id": 16
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "(sqlite3.OperationalError) table threat_logs has no column named payload\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, payload, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('TEST-20260222144228', '2026-02-22 09:12:28.354272', 'Unknown', 'Critical', 0.95, 'red_team_simulation', 'red_team_attack', 'Red Team Attack: Network Anomaly - Intensity: 90%', '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\\nEMAIL PHISHING PAYLOAD - Test\\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\\nFrom: attacker@test.com\\nSubject: Test Payload\\nContent: This is a test', 0, 50.0, None, '{}', '1.0')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+    "timestamp": "2026-02-22T14:42:28.355272",
+    "log_id": 1
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "(sqlite3.OperationalError) table threat_logs has no column named payload\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, payload, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('TEST-20260222144653', '2026-02-22 09:16:53.048257', 'Unknown', 'Critical', 0.95, 'red_team_simulation', 'red_team_attack', 'Red Team Attack: Network Anomaly - Intensity: 90%', 'Test payload content', 0, 50.0, None, '{}', '1.0')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+    "timestamp": "2026-02-22T14:46:53.049955",
+    "log_id": 1
+  },
+  {
+    "event_type": "error",
+    "endpoint": "/simulate-attack",
+    "error": "(sqlite3.OperationalError) table threat_logs has no column named payload\n[SQL: INSERT INTO threat_logs (id, timestamp, threat_type, risk_level, confidence, source, indicator, description, payload, mitigated, detection_time_ms, response_time_ms, features, model_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: ('TEST-20260222144702', '2026-02-22 09:17:02.388349', 'Unknown', 'Medium', 0.745, 'red_team_simulation', 'red_team_attack', 'Red Team Attack: Network Anomaly - Intensity: 15%', '', 0, 50.0, None, '{}', '1.0')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+    "timestamp": "2026-02-22T14:47:02.391347",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222144758",
+    "intensity": 0.9,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:47:58.416771",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T14:48:14.276366",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T14:48:14.547588",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "brute_force_attack",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T14:48:15.107042",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [
+      "process_creation"
+    ],
+    "timestamp": "2026-02-22T14:48:17.597909",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "privilege_escalation",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:17.951135",
+    "log_id": 6
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:20.306786",
+    "log_id": 7
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "data_exfiltration",
+    "threat_score": 0.75,
+    "severity": "Critical",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T14:48:21.081478",
+    "log_id": 8
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:23.230327",
+    "log_id": 9
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "malware_detection",
+    "threat_score": 0.0,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:23.350029",
+    "log_id": 10
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T14:48:25.509382",
+    "log_id": 11
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "credential_harvesting",
+    "threat_score": 0.6,
+    "severity": "High",
+    "patterns": [
+      "failed_login",
+      "privilege_escalation",
+      "process_creation",
+      "unusual_port",
+      "dns_anomaly",
+      "lateral_movement",
+      "file_access"
+    ],
+    "timestamp": "2026-02-22T14:48:25.635434",
+    "log_id": 12
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:27.749329",
+    "log_id": 13
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "lateral_movement",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:27.897687",
+    "log_id": 14
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:30.062523",
+    "log_id": 15
+  },
+  {
+    "event_type": "threat_detection",
+    "detection_source": "command_and_control",
+    "threat_score": 0.2,
+    "severity": "Low",
+    "patterns": [],
+    "timestamp": "2026-02-22T14:48:30.194197",
+    "log_id": 16
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "privilege_escalation",
+    "attack_id": "TEST-20260222144904",
+    "intensity": 0.9,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:49:04.275153",
+    "log_id": 17
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222144913",
+    "intensity": 0.9,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:49:13.827123",
+    "log_id": 18
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222145256",
+    "intensity": 0.85,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:52:56.786944",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware",
+    "attack_id": "TEST-20260222145300",
+    "intensity": 0.85,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:53:00.953060",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network",
+    "attack_id": "TEST-20260222145305",
+    "intensity": 0.85,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:53:05.094330",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222145328",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:53:28.129929",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222145638",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:56:38.116823",
+    "log_id": 1
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "malware_mutation",
+    "attack_id": "TEST-20260222145801",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:58:01.981960",
+    "log_id": 2
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "network_anomaly",
+    "attack_id": "TEST-20260222145811",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T14:58:11.087175",
+    "log_id": 3
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222150407",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T15:04:07.454824",
+    "log_id": 4
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222150412",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T15:04:12.073738",
+    "log_id": 5
+  },
+  {
+    "event_type": "threat_simulation",
+    "attack_type": "phishing",
+    "attack_id": "TEST-20260222150445",
+    "intensity": 0.15,
+    "threat_score": 0.6,
+    "timestamp": "2026-02-22T15:04:45.171627",
+    "log_id": 6
+  }
+]
